@@ -3,7 +3,7 @@ function Navbar() {
     <nav className="navbar">
       <div className="navbar-container">
         <div className="navbar-logo">
-          Stock Management
+          Stock Managemen
         </div>
         <ul className="navbar-menu">
           <li><a href="#home" className="navbar-link">Home</a></li>

@@ -46,7 +46,7 @@ function ProductForm({ selectedProduct, onSuccess }) {
       <h2 className="form-title">{form.id ? "Edit" : "Create"} Product</h2>
 
       <div className="form-group">
-        <label>Product Name</label>
+        <label>Nama Produk</label>
         <input
           type="text"
           name="name"
@@ -58,7 +58,7 @@ function ProductForm({ selectedProduct, onSuccess }) {
       </div>
 
       <div className="form-group">
-        <label>Price</label>
+        <label>Harga</label>
         <input
           type="number"
           name="price"
@@ -70,7 +70,7 @@ function ProductForm({ selectedProduct, onSuccess }) {
       </div>
 
       <div className="form-group">
-        <label>Stock</label>
+        <label>Stok</label>
         <input
           type="number"
           name="stock"

@@ -7,9 +7,9 @@ function Home({ onCreateClick, onEdit, reload }) {
       <Navbar />
       <div className="page-container">
         <div className="page-header">
-          <h1>Product Management</h1>
+          <h1>Produk Managemen</h1>
           <button className="btn-create" onClick={onCreateClick}>
-            + Add New Product
+            + Tambah Produk
           </button>
         </div>
         <ProductList onEdit={onEdit} reload={reload} />

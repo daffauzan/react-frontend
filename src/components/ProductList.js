@@ -26,10 +26,10 @@ function ProductList({ onEdit, reload }) {
         <thead>
           <tr>
             <th>ID</th>
-            <th>Name</th>
-            <th>Price</th>
-            <th>Stock</th>
-            <th>Actions</th>
+            <th>Nama Barang</th>
+            <th>Harga</th>
+            <th>Stok</th>
+            <th>Aksi</th>
           </tr>
         </thead>
         <tbody>
